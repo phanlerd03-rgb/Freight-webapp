@@ -28,7 +28,6 @@
       <li><a href="/sea-route-map.html" target="_blank">🗺️ แผนที่เส้นทางเรือ</a></li>
       <li><a href="/cs-import-docs.html" target="_blank">📥 เอกสารนำเข้า</a></li>
       <li><a href="/cs-export-docs.html" target="_blank">📤 เอกสารส่งออก</a></li>
-      <li><a href="#blog" data-i18n="nav.blog">บทความ</a></li>
       <li><a href="#contact" data-i18n="nav.contact">ติดต่อเรา</a></li>
     </ul>
     <button class="btn-lang" id="langToggle" onclick="toggleLang()">🇬🇧 EN</button>
@@ -759,69 +758,6 @@
 
 <!-- WHY US -->
 <!-- SEARATES FREIGHT TOOLS -->
-<!-- BLOG -->
-<section class="section section-dark" id="blog">
-  <div class="container">
-    <div class="section-header">
-      <span class="section-badge" data-i18n="blog.badge">บทความ & ข่าวสาร</span>
-      <h2 class="section-title" data-i18n="blog.title">อัปเดตข้อมูลการขนส่ง</h2>
-      <p class="section-subtitle" data-i18n="blog.subtitle">ความรู้ คู่มือ และราคาล่าสุดจากทีมงาน PIT Freight</p>
-    </div>
-
-    <!-- Search Bar -->
-    <div class="blog-search-wrap">
-      <div class="blog-search-box">
-        <span class="blog-search-icon">🔍</span>
-        <input type="text" id="blogSearchInput" class="blog-search-input"
-          placeholder="ค้นหาบทความ... / Search articles..."
-          oninput="debouncedSearch(this.value)"
-          autocomplete="off">
-        <button class="blog-search-clear" id="blogSearchClear" onclick="clearBlogSearch()" style="display:none">✕</button>
-      </div>
-    </div>
-
-    <!-- Language Filter -->
-    <div class="blog-lang-filters" id="blogLangFilters">
-      <button class="blog-lang-filter-btn active" onclick="filterBlogLang(this, '')">🌐 All</button>
-      <button class="blog-lang-filter-btn" onclick="filterBlogLang(this, 'th')">🇹🇭 ภาษาไทย</button>
-      <button class="blog-lang-filter-btn" onclick="filterBlogLang(this, 'en')">🇬🇧 English</button>
-    </div>
-
-    <!-- Category Filter -->
-    <div class="blog-filters" id="blogFilters">
-      <button class="blog-filter-btn active" data-category="" onclick="filterBlog(this, '')">
-        <span data-i18n="blog.filter.all">ทั้งหมด</span>
-      </button>
-      <button class="blog-filter-btn" data-category="คู่มือ" onclick="filterBlog(this, 'คู่มือ')">📘 คู่มือ / Guide</button>
-      <button class="blog-filter-btn" data-category="ราคา & โปรโมชัน" onclick="filterBlog(this, 'ราคา & โปรโมชัน')">💰 ราคา & โปร</button>
-      <button class="blog-filter-btn" data-category="ข่าวสาร" onclick="filterBlog(this, 'ข่าวสาร')">📰 ข่าวสาร</button>
-      <button class="blog-filter-btn" data-category="เคล็ดลับ" onclick="filterBlog(this, 'เคล็ดลับ')">💡 เคล็ดลับ</button>
-    </div>
-
-    <!-- Blog Grid -->
-    <div class="blog-grid" id="blogGrid">
-      <div class="blog-loading">
-        <div class="spinner"></div>
-        <p>กำลังโหลดบทความ...</p>
-      </div>
-    </div>
-
-    <div class="blog-load-more" id="blogLoadMore" style="display:none">
-      <button class="btn btn-outline" onclick="loadMoreBlog()">
-        <span data-i18n="blog.loadMore">โหลดเพิ่มเติม</span>
-      </button>
-    </div>
-  </div>
-</section>
-
-<!-- BLOG POST MODAL -->
-<div class="blog-modal" id="blogModal" style="display:none">
-  <div class="blog-modal-overlay" onclick="closeBlogModal()"></div>
-  <div class="blog-modal-box">
-    <button class="blog-modal-close" onclick="closeBlogModal()">✕</button>
-    <div class="blog-modal-content" id="blogModalContent"></div>
-  </div>
-</div>
 
 <!-- CONTACT -->
 <section class="section" id="contact">
@@ -983,7 +919,6 @@
 
 <script src="/js/i18n.js?v=2"></script>
 <script src="/js/chatbot.js?v=2"></script>
-<script src="/js/blog.js?v=4"></script>
 <script src="/js/globe.js?v=1"></script>
 <script src="/js/import-tax.js?v=1"></script>
 <script src="/js/app.js?v=2"></script>
