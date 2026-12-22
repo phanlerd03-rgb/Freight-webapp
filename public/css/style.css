@@ -113,6 +113,15 @@ img { max-width: 100%; }
   box-shadow: 0 0 0 60px rgba(201,168,76,.02), 0 0 0 120px rgba(201,168,76,.015), 0 0 0 200px rgba(201,168,76,.008);
   pointer-events: none;
 }
+.hero-globe { width: min(680px, 50vw); height: min(680px, 50vw); right: -6%; }
+.hero-globe-canvas {
+  position: absolute; inset: 0; display: block;
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, rgba(0,0,0,.55) 28%, #000 48%);
+  mask-image: linear-gradient(to right, transparent 0%, rgba(0,0,0,.55) 28%, #000 48%);
+}
+@media (max-width: 900px) {
+  .hero-globe { width: 440px; height: 440px; right: -32%; top: 56%; opacity: .55; }
+}
 .hero-globe::before {
   content: ''; position: absolute; inset: 40px; border-radius: 50%;
   border: 1px solid rgba(255,255,255,.04);
